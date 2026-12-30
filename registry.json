@@ -1,0 +1,24 @@
+{
+    "version":  1,
+    "updated_at":  "2026-12-30",
+    "extensions":  [
+                       {
+                           "id":  "internet-archive",
+                           "name":  "internet-archive",
+                           "display_name":  "Internet Archive",
+                           "version":  "1.0.0",
+                           "author":  "Murugan-Sekar",
+                           "description":  "Search and play freely shared live concerts and netlabel releases in FLAC, up to 24-bit, from archive.org.",
+                           "download_url":  "https://raw.githubusercontent.com/Murugan-Sekar/HiRes-Extensions/main/dist/internet-archive.spotiflac-ext",
+                           "category":  "download",
+                           "tags":  [
+                                        "flac",
+                                        "hi-res",
+                                        "live"
+                                    ],
+                           "downloads":  0,
+                           "updated_at":  "2026-12-30",
+                           "min_app_version":  "3.8.0"
+                       }
+                   ]
+}

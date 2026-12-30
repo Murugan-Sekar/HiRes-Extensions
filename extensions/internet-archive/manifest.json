@@ -1,0 +1,42 @@
+{
+  "name": "internet-archive",
+  "displayName": "Internet Archive",
+  "version": "1.0.0",
+  "author": "Murugan-Sekar",
+  "description": "Search and play freely shared live concerts and netlabel releases in FLAC, up to 24-bit, from archive.org.",
+  "homepage": "https://archive.org/details/etree",
+  "type": ["metadata_provider", "download_provider"],
+  "permissions": {
+    "network": ["archive.org", "*.archive.org"],
+    "storage": false,
+    "file": true
+  },
+  "settings": [
+    {
+      "key": "hires_only",
+      "type": "boolean",
+      "label": "24-bit only",
+      "description": "Only show recordings that have 24-bit FLAC files",
+      "default": false
+    }
+  ],
+  "qualityOptions": [
+    {
+      "id": "BEST",
+      "label": "Best available FLAC",
+      "description": "The original FLAC file, 24-bit when the recording has it"
+    }
+  ],
+  "minAppVersion": "3.8.0",
+  "skipMetadataEnrichment": true,
+  "skipBuiltInFallback": true,
+  "searchBehavior": {
+    "enabled": true,
+    "placeholder": "Search live concerts and netlabels...",
+    "thumbnailRatio": "square"
+  },
+  "urlHandler": {
+    "enabled": true,
+    "patterns": ["archive.org/details/"]
+  }
+}
