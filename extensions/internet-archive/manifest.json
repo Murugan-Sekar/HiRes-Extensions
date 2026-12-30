@@ -27,7 +27,7 @@
       "description": "The original FLAC file, 24-bit when the recording has it"
     }
   ],
-  "minAppVersion": "3.8.0",
+  "minAppVersion": "1.0.0",
   "skipMetadataEnrichment": true,
   "skipBuiltInFallback": true,
   "searchBehavior": {
